@@ -1,4 +1,3 @@
-# How to debug Flutter apps
 It is possible to do most things, including source-level debugging, profiling and hot reload when you debug Flutter apps on this embedder. Note that you need to use `libflutter_engine.so` built with **debug mode**.
 
 ## Getting the Observatory port
