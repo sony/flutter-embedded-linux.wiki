@@ -1,4 +1,4 @@
-Flutter for Embedded Linux Wiki
+# Documentation
 
 ## Setting up
 - [How to use Flutter for Embedded Linux](https://github.com/sony/flutter-embedded-linux/wiki/How-to-use-Flutter-for-Embedded-Linux)
