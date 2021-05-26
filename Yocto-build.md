@@ -1,0 +1,1 @@
+If you want to build using Yocto, see: [meta-flutter](https://github.com/sony/flutter-embedded-linux/tree/master/meta-flutter)
