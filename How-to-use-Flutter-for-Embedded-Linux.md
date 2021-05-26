@@ -1,5 +1,3 @@
-# Documentation
-
 ## 1. Install libraries
 You need to install the following dependent libraries to build and run. Here introduce how to install the libraries on Debian-based systems like Ubuntu.
 
@@ -51,7 +49,7 @@ $ sudo apt install libx11-dev
 ```
 
 ### Install Flutter Engine library
-This embedder requres `libflutter_engine.so` (Flutter embedder library). You need to install it in `<path_to_cmake_build_directory>` to build. See: [Building Flutter Engine embedder](./building-engine-embedder.md)
+This embedder requres `libflutter_engine.so` (Flutter embedder library). You need to install it in `<path_to_cmake_build_directory>` to build. See: [Building Flutter Engine embedder](https://github.com/sony/flutter-embedded-linux/wiki/Building-Flutter-Engine-embedder)
 
 Or you can download a specific pre-built Flutter Engine from Google's infra by the following steps, but it's limited to **debug mode** and **x64** targets.
 
@@ -170,7 +168,7 @@ $ flutter doctor
 ```
 
 Please note that you must use the same version (channel) that you built Flutter embedder for. I recommend that you use the latest version of the master channel for both the SDK and Flutter Engine.
-See also: [Building Flutter Engine embedder](./building-engine-embedder.md)
+See also: [Building Flutter Engine embedder](https://github.com/sony/flutter-embedded-linux/wiki/Building-Flutter-Engine-embedder)
 
 ### Build Flutter app
 Here introduce how to build the flutter sample app.
@@ -241,7 +239,7 @@ If you want to switch back from CUI to GUI, run `Ctrl + Alt + F2` keys in a term
 You need to run this program by a user who has the permission to access the input devices(/dev/input/xxx), if you use the DRM backend. Generally, it is a root user or a user who belongs to an input group.
 
 ## 6. Debugging Flutter apps
-You can do debugging Flutter apps. Please see: [How to debug Flutter apps](./debugging.md)
+You can do debugging Flutter apps. Please see: [How to debug Flutter apps](https://github.com/sony/flutter-embedded-linux/wiki/How-to-debug-Flutter-apps)
 
 ## 7. Settings of weston.ini file (Only when using Weston desktop-shell)
 Sets the following parameters when this embedder works as a desktop-shell on Weston. Sample file can be found [examples/config/weston.ini](../examples/config/weston.ini). See also `man weston.ini`.
