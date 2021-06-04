@@ -9,6 +9,4 @@
 
 ## How to run
 - [Running Flutter apps](https://github.com/sony/flutter-embedded-linux/wiki/Running-Flutter-apps)
-
-## How to debug
 - [How to debug Flutter apps](https://github.com/sony/flutter-embedded-linux/wiki/How-to-debug-Flutter-apps)
