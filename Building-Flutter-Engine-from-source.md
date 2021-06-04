@@ -144,3 +144,6 @@ $ LD_LIBRARY_PATH=/usr/lib/flutter_engine/profile/ ./flutter-client ./sample/bui
 # e.g. Run in release mode
 $ LD_LIBRARY_PATH=/usr/lib/flutter_engine/release/ ./flutter-client ./sample/build/linux/x64/release/bundle
 ```
+
+### clang_x64/gen_snapshot
+If you want to cross-build for arm64 on x64, you need to use `out/linux_*_arm64/clang_x64/gen_snapshot` later. See also: https://github.com/sony/flutter-embedded-linux/wiki/Building-Flutter-apps#cross-build-for-arm64-targets-on-x64-hosts
