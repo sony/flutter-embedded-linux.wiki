@@ -12,7 +12,7 @@ $ cmake --build .
 ```
 
 ### Build for Wayland backend (Weston desktop-shell)
-This binary will run as a desktop-shell by setting `weston.ini` when Weston starts. See [Settings of weston.ini file](#7-settings-of-westonini-file-only-when-using-weston-desktop-shell).
+This binary will run as a desktop-shell by setting `weston.ini` when Weston starts. See [Settings of weston.ini file](https://github.com/sony/flutter-embedded-linux/wiki/Settings-of-weston.ini-file-for-Weston-desktop-shell).
 
 ```Shell
 $ mkdir build
