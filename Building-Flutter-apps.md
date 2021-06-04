@@ -27,13 +27,17 @@ Note that you need to build Flutter apps in the same mode(release/debug) `libflu
 $ flutter create sample
 $ cd sample/$ cd sample/
 $ flutter build linux
-$ cd ..
 ```
+The build result: `build/linux/{cpu-arch}/release/bundle/`
 
 ### Build in debug mode:
 ```Shell
+$ flutter create sample
+$ cd sample/$ cd sample/
 $ flutter build linux --debug
 ```
+
+The build result: `build/linux/{cpu-arch}/debug/bundle/`
 
 If you want to work Flutter apps in debug mode, you can do the following steps on both x64 and arm64 hosts. In debug mode, the Flutter bundle artifacts are not architecturally different between x64 and arm64.
 
