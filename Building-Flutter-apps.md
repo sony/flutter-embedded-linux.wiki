@@ -10,7 +10,7 @@ $ flutter doctor
 ```
 
 Please note that you must use the same version (channel) that you built Flutter embedder for. I recommend that you use the latest version of the master channel for both the SDK and Flutter Engine.
-See also: [Building Flutter Engine embedder](https://github.com/sony/flutter-embedded-linux/wiki/Building-Flutter-Engine-embedder)
+See also: [Building Flutter Engine](https://github.com/sony/flutter-embedded-linux/wiki/Building-Flutter-Engine-from-source)
 
 ## Building Flutter apps
 Here introduce how to build the flutter sample app.
