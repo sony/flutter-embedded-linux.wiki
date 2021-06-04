@@ -6,6 +6,7 @@
 - [Source Code for examples](https://github.com/sony/flutter-embedded-linux/wiki/Source-Code-for-examples)
 - [Building Embedded Linux-embedding for Flutter](https://github.com/sony/flutter-embedded-linux/wiki/Building-Embedded-Linux-embedding-for-Flutter)
 - [Building Flutter apps](https://github.com/sony/flutter-embedded-linux/wiki/Building-Flutter-apps)
+- [Running Flutter apps](https://github.com/sony/flutter-embedded-linux/wiki/Running-Flutter-apps)
 - [Yocto build](https://github.com/sony/flutter-embedded-linux/wiki/Yocto-build)
 
 ## Debugging
