@@ -60,20 +60,23 @@ $ export FLUTTER_SDK=/opt/flutter
 # Package name of the build target Flutter app
 $ export APP_PACKAGE_NAME=sample
 
+# The build data.
+$ export RESULT_DIR=build/linux-embedded-arm64
+$ export BUILD_MODE=release
+
+$ mkdir -p .dart_tool/flutter_build/flutter-embedded-linux
+$ mkdir -p ${RESULT_DIR}/${BUILD_MODE}/bundle/lib/
+$ mkdir -p ${RESULT_DIR}/${BUILD_MODE}/bundle/data/
+
 # You need to use `gen_snapshot` for cross-building
 $ mkdir -p ${FLUTTER_SDK}/bin/cache/artifacts/engine/linux-arm64-release/clang_x64
 $ cp <path_to_your_working_directory_to_build_engine>/src/out/linux_release_arm64/clang_x64/gen_snapshot \
-   ${FLUTTER_SDK}/bin/cache/artifacts/engine/linux-arm64-release/clang_x64/gen_snapshot
-
-# The result will be outputted in `build/linux-embedded-arm64/release/bundle`.
-$ mkdir -p .dart_tool/flutter_build/flutter-embedded-linux
-$ mkdir -p build/linux-embedded-arm64/release/bundle/lib/
-$ mkdir -p build/linux-embedded-arm64/release/bundle/data/
+  ${FLUTTER_SDK}/bin/cache/artifacts/engine/linux-arm64-release/clang_x64/gen_snapshot
 
 # Build Flutter assets.
-$ flutter build bundle --asset-dir=build/linux-embedded-arm64/release/bundle/data/flutter_assets
+$ flutter build bundle --asset-dir=${RESULT_DIR}/${BUILD_MODE}/bundle/data/flutter_assets
 $ cp ${FLUTTER_SDK}/bin/cache/artifacts/engine/linux-x64/icudtl.dat \
-    build/linux-embedded-arm64/release/bundle/data/
+   ${RESULT_DIR}/${BUILD_MODE}/bundle/data/
 
 # Build kernel_snapshot.
 $ ${FLUTTER_SDK}/bin/cache/dart-sdk/bin/dart \
@@ -99,7 +102,7 @@ $ ${FLUTTER_SDK}/bin/cache/artifacts/engine/linux-arm64-release/clang_x64/gen_sn
   --strip \
   .dart_tool/flutter_build/flutter-embedded-linux/app.dill
 
-$ cp .dart_tool/flutter_build/flutter-embedded-linux/libapp.so build/linux-embedded-arm64/release/bundle/lib/
+$ cp .dart_tool/flutter_build/flutter-embedded-linux/libapp.so ${RESULT_DIR}/${BUILD_MODE}/bundle/lib/
 ```
 
 The build result: `build/linux-embedded-arm64/release/bundle`
