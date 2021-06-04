@@ -1,0 +1,78 @@
+There are several build ways, so please use the one you like.
+
+## Self-build
+
+### Build for Wayland backend (Stand-alone Wayland app)
+
+```Shell
+$ mkdir build
+$ cd build
+$ cmake -DUSER_PROJECT_PATH=examples/flutter-wayland-client ..
+$ cmake --build .
+```
+
+### Build for Wayland backend (Weston desktop-shell)
+This binary will run as a desktop-shell by setting `weston.ini` when Weston starts. See [Settings of weston.ini file](#7-settings-of-westonini-file-only-when-using-weston-desktop-shell).
+
+```Shell
+$ mkdir build
+$ cd build
+$ cmake -DUSER_PROJECT_PATH=examples/flutter-weston-desktop-shell ..
+$ cmake --build .
+```
+
+### Build for DRM backend
+
+#### Use GBM
+
+```Shell
+$ mkdir build
+$ cd build
+$ cmake -DUSER_PROJECT_PATH=examples/flutter-drm-gbm-backend ..
+$ cmake --build .
+```
+
+#### Use EGLStream
+
+```Shell
+$ mkdir build
+$ cd build
+$ cmake -DUSER_PROJECT_PATH=examples/flutter-drm-eglstream-backend ..
+$ cmake --build .
+```
+
+### Build for x11 backend (Stand-alone X11 app)
+Basically, the x11 backend is just only for debugging and developing Flutter apps on desktops. And it's still being implemented now.
+
+```Shell
+$ mkdir build
+$ cd build
+$ cmake -DUSER_PROJECT_PATH=examples/flutter-x11-client ..
+$ cmake --build .
+```
+
+## Cross-build
+You need to create a toolchain file to cross compile using the Yocto SDK for aarch64 on x64 hosts. [toolchain-template.cmake](../cmake/cross-toolchain-aarch64-template.cmake) is the templete file for aarch64 toolchain. Also, you need to modify <path_to_user_target_sysroot> appropriately for your environment if you want to use the template file.
+```Shell
+$ cmake -DUSER_PROJECT_PATH=<path_to_user_project> -DCMAKE_TOOLCHAIN_FILE=<toolchain-template-file> ..
+```
+
+## Yocto-build
+If you want to build using Yocto, see: [meta-flutter](../meta-flutter/)
+
+## How to debug the embedder
+You need to build the embedder with `CMAKE_BUILD_TYPE=Debug` option if you want to debug the embedder. Using this option, you can get gather logs and debug them with debuggers such as gdb / lldb.
+
+```Shell
+$ cmake -DUSER_PROJECT_PATH=<path_to_user_project> -DCMAKE_BUILD_TYPE=Debug ..
+```
+
+## User configuration parameters (CMAKE options)
+Please edit `cmake/user_config.cmake` file.
+
+| Option | Description |
+| ------------- | ------------- |
+| BACKEND_TYPE | Select WAYLAND, DRM-GBM, DRM-EGLSTREAM, or X11 as the display backend type (The default setting is WAYLAND) |
+| DESKTOP_SHELL | Work as Weston desktop-shell |
+| USE_VIRTUAL_KEYBOARD | Use Virtual Keyboard (Only available when you choose Wayland backend) |
+| USE_GLES3 | Use OpenGLES3 instead of OpenGLES2 |
