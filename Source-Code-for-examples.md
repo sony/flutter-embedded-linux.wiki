@@ -1,0 +1,1 @@
+There are sample projects in [`examples`](https://github.com/sony/flutter-embedded-linux/tree/master/examples) directory. You can also comunicate with Dart code by using the plugin APIs with the same specifications as with Flutter desktops for Windows.
