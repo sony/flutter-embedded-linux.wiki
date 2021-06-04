@@ -52,13 +52,13 @@ $ cmake --build .
 ```
 
 ## Cross-build
-You need to create a toolchain file to cross compile using the Yocto SDK for aarch64 on x64 hosts. [toolchain-template.cmake](../cmake/cross-toolchain-aarch64-template.cmake) is the templete file for aarch64 toolchain. Also, you need to modify <path_to_user_target_sysroot> appropriately for your environment if you want to use the template file.
+You need to create a toolchain file to cross compile using the Yocto SDK for aarch64 on x64 hosts. [toolchain-template.cmake](https://github.com/sony/flutter-embedded-linux/cmake/cross-toolchain-aarch64-template.cmake) is the templete file for aarch64 toolchain. Also, you need to modify <path_to_user_target_sysroot> appropriately for your environment if you want to use the template file.
 ```Shell
 $ cmake -DUSER_PROJECT_PATH=<path_to_user_project> -DCMAKE_TOOLCHAIN_FILE=<toolchain-template-file> ..
 ```
 
 ## Yocto-build
-If you want to build using Yocto, see: [meta-flutter](../meta-flutter/)
+If you want to build using Yocto, see: [meta-flutter](https://github.com/sony/flutter-embedded-linux/meta-flutter/)
 
 ## How to debug the embedder
 You need to build the embedder with `CMAKE_BUILD_TYPE=Debug` option if you want to debug the embedder. Using this option, you can get gather logs and debug them with debuggers such as gdb / lldb.
