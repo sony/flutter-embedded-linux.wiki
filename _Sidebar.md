@@ -9,4 +9,5 @@
 
 ## How to run
 - [How to run Flutter apps](https://github.com/sony/flutter-embedded-linux/wiki/How-to-run-Flutter-apps)
+  - [Settings of weston.ini for Weston desktop-shell](https://github.com/sony/flutter-embedded-linux/wiki/Settings-of-weston.ini-file-for-Weston-desktop-shell)
 - [How to debug Flutter apps](https://github.com/sony/flutter-embedded-linux/wiki/How-to-debug-Flutter-apps)
