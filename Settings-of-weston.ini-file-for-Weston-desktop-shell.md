@@ -1,3 +1,5 @@
+Only when using [Weston desktop-shell](https://github.com/sony/flutter-embedded-linux/tree/master/examples/flutter-weston-desktop-shell), this page helps you.
+
 Sets the following parameters when this embedder works as a desktop-shell on Weston. Sample file can be found [examples/config/weston.ini](https://github.com/sony/flutter-embedded-linux/blob/master/examples/config/weston.ini). See also `man weston.ini`.
 
 ## shell section
