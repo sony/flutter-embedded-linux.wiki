@@ -74,5 +74,4 @@ Please edit `cmake/user_config.cmake` file.
 | ------------- | ------------- |
 | BACKEND_TYPE | Select WAYLAND, DRM-GBM, DRM-EGLSTREAM, or X11 as the display backend type (The default setting is WAYLAND) |
 | DESKTOP_SHELL | Work as Weston desktop-shell |
-| USE_VIRTUAL_KEYBOARD | Use Virtual Keyboard (Only available when you choose Wayland backend) |
 | USE_GLES3 | Use OpenGLES3 instead of OpenGLES2 |
