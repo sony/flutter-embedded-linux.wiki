@@ -7,7 +7,7 @@ There are several build ways, so please use the one you like.
 ```Shell
 $ mkdir build
 $ cd build
-$ cmake -DUSER_PROJECT_PATH=examples/flutter-wayland-client ..
+$ cmake -DUSER_PROJECT_PATH=examples/flutter-wayland-client -DCMAKE_BUILD_TYPE=Release ..
 $ cmake --build .
 ```
 
@@ -17,7 +17,7 @@ This binary will run as a desktop-shell by setting `weston.ini` when Weston star
 ```Shell
 $ mkdir build
 $ cd build
-$ cmake -DUSER_PROJECT_PATH=examples/flutter-weston-desktop-shell ..
+$ cmake -DUSER_PROJECT_PATH=examples/flutter-weston-desktop-shell -DCMAKE_BUILD_TYPE=Release ..
 $ cmake --build .
 ```
 
@@ -28,7 +28,7 @@ $ cmake --build .
 ```Shell
 $ mkdir build
 $ cd build
-$ cmake -DUSER_PROJECT_PATH=examples/flutter-drm-gbm-backend ..
+$ cmake -DUSER_PROJECT_PATH=examples/flutter-drm-gbm-backend -DCMAKE_BUILD_TYPE=Release ..
 $ cmake --build .
 ```
 
@@ -37,7 +37,7 @@ $ cmake --build .
 ```Shell
 $ mkdir build
 $ cd build
-$ cmake -DUSER_PROJECT_PATH=examples/flutter-drm-eglstream-backend ..
+$ cmake -DUSER_PROJECT_PATH=examples/flutter-drm-eglstream-backend -DCMAKE_BUILD_TYPE=Release ..
 $ cmake --build .
 ```
 
@@ -47,7 +47,7 @@ Basically, the x11 backend is just only for debugging and developing Flutter app
 ```Shell
 $ mkdir build
 $ cd build
-$ cmake -DUSER_PROJECT_PATH=examples/flutter-x11-client ..
+$ cmake -DUSER_PROJECT_PATH=examples/flutter-x11-client -DCMAKE_BUILD_TYPE=Release ..
 $ cmake --build .
 ```
 
