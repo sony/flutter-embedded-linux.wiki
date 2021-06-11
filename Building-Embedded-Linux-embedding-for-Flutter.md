@@ -58,7 +58,7 @@ $ cmake -DUSER_PROJECT_PATH=<path_to_user_project> -DCMAKE_TOOLCHAIN_FILE=<toolc
 ```
 
 ## Yocto-build
-If you want to build using Yocto, see: [meta-flutter](https://github.com/sony/flutter-embedded-linux/tree/master/meta-flutter)
+If you want to build using Yocto, see: [meta-flutter](https://github.com/sony/meta-flutter)
 
 ## How to debug the embedder
 You need to build the embedder with `CMAKE_BUILD_TYPE=Debug` option if you want to debug the embedder. Using this option, you can get gather logs and debug them with debuggers such as gdb / lldb.
