@@ -9,7 +9,7 @@ Welcome to the flutter-embedded-linux wiki! All documentation for this software 
 4. [Building Embedded Linux-embedding for Flutter](https://github.com/sony/flutter-embedded-linux/wiki/Building-Embedded-Linux-embedding-for-Flutter)
 
 ### Building using Yocto
-If you want to build using Yocto, see: [meta-flutter](https://github.com/sony/flutter-embedded-linux/tree/master/meta-flutter)
+If you want to build using Yocto, see: [meta-flutter](https://github.com/sony/meta-flutter)
 
 ## 2. Running Flutter apps
 - [Building Flutter apps](https://github.com/sony/flutter-embedded-linux/wiki/Building-Flutter-apps)
