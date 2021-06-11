@@ -1,4 +1,5 @@
 See also:
+- [Compiling the engine](https://github.com/flutter/flutter/wiki/Compiling-the-engine)
 - [Custom Flutter Engine Embedders](https://github.com/flutter/flutter/wiki/Custom-Flutter-Engine-Embedders)
 - [Custom Flutter Engine Embedding in AOT Mode](https://github.com/flutter/flutter/wiki/Custom-Flutter-Engine-Embedding-in-AOT-Mode)
 
