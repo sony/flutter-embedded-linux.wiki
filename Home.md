@@ -15,3 +15,6 @@ If you want to build using Yocto, see: [meta-flutter](https://github.com/sony/me
 - [Building Flutter apps](https://github.com/sony/flutter-embedded-linux/wiki/Building-Flutter-apps)
 - [How to run Flutter apps](https://github.com/sony/flutter-embedded-linux/wiki/How-to-run-Flutter-apps)
 - [How to debug Flutter apps](https://github.com/sony/flutter-embedded-linux/wiki/How-to-debug-Flutter-apps)
+
+## 3. Flutter plugins for Embedded Linux
+To Be Added
