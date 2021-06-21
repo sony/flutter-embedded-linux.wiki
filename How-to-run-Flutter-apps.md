@@ -1,8 +1,24 @@
-## Run with Wayland backend
+## 1. Run with Wayland backend
 Wayland compositor such as Weston must be running before running the program.
 
 ```Shell
 $ ./flutter-client --bundle=./sample/build/linux/x64/release/bundle
+```
+
+### Command options
+
+`./flutter-client` has a few options. See the bellow.
+
+```Shell
+Usage: ./flutter-client --bundle=<value> 
+Global options:
+-b, --bundle=<value>        Path to Flutter app bundle
+-f, --fullscreen            Always full-screen display
+-n, --no-cursor             No mouse cursor/pointer
+-k, --onscreen-keyboard     Enable on-screen keyboard
+-d, --window-decoration     Enable window decorations
+-w, --width=<value>         Flutter app window width
+-h, --height=<value>        Flutter app window height
 ```
 
 ### Supplement
@@ -21,7 +37,7 @@ $ LD_LIBRARY_PATH=/usr/lib/flutter_engine/profile/ ./flutter-client --bundle=./s
 $ LD_LIBRARY_PATH=/usr/lib/flutter_engine/release/ ./flutter-client --bundle=./sample/build/linux/x64/release/bundle
 ```
 
-## Run with DRM backend
+## 2. Run with DRM backend
 You need to switch from GUI which is running X11 or Wayland to the Character User Interface (CUI). In addition, `FLUTTER_DRM_DEVICE` must be set properly. The default value is `/dev/dri/card0`.
 
 ```Shell
@@ -34,7 +50,7 @@ If you want to switch back from CUI to GUI, run `Ctrl + Alt + F2` keys in a term
 ### Note
 You need to run this program by a user who has the permission to access the input devices(/dev/input/xxx), if you use the DRM backend. Generally, it is a root user or a user who belongs to an input group.
 
-## Logging levels
+## 3. Logging levels
 The logging levels of the embedder are controlled by `FLUTTER_LOG_LEVELS` environment var. If you want to do debugging, set `FLUTTER_LOG_LEVELS`. The default level is `WARNING`.
 
 ```Shell
