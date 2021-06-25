@@ -2,8 +2,17 @@
 Wayland compositor such as Weston must be running before running the program.
 
 ```Shell
-$ ./flutter-client --bundle=./sample/build/linux/x64/release/bundle
+$ ./flutter-client -b ./sample/build/linux/x64/release/bundle
 ```
+
+### Tips: Debug on Linux desktop hosts
+Window decorations such as the title bar and close button are shown by using `-d` option. Note that this feature is just for debugging on Linux hosts. Therefore, the window decorations are a very simple theme.
+
+```Shell
+$ ./flutter-client -b ./sample/build/linux/x64/release/bundle -d
+```
+
+<img width="640" alt="decorations" src="https://user-images.githubusercontent.com/62131389/123222557-062e8280-d50b-11eb-9fc5-4cab899fb2f9.png">
 
 ### Command options
 
