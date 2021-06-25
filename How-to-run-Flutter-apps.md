@@ -6,7 +6,7 @@ $ ./flutter-client -b ./sample/build/linux/x64/release/bundle
 ```
 
 ### Tips: Debug on Linux desktop hosts
-Window decorations such as the title bar and close button are shown by using `-d` option. Note that this feature is just for debugging on Linux hosts. Therefore, the window decorations are a very simple theme.
+Wayland compositors don't such as the title bar and close button, so Wayland apps need to create it themselves. In this software, Window decorations are shown by using `-d` option. Note that this feature is just for debugging on Linux hosts. Generally, in embedded systems, window decorations aren't necessary. Therefore, the window decorations are a very simple theme.
 
 ```Shell
 $ ./flutter-client -b ./sample/build/linux/x64/release/bundle -d
