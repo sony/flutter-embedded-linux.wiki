@@ -5,6 +5,13 @@ Wayland compositor such as Weston must be running before running the program.
 $ ./flutter-client -b ./sample/build/linux/x64/release/bundle
 ```
 
+### Tips: path to the bundle of Flutter apps
+It is safer to specify the bundle path as an absolute path. Note that if it is a relative path, it will be a relative path from the executable binary. If the path is specified incorrectly, you will get the following error message.
+```Shell:
+embedder.cc (982): 'FlutterEngineInitialize' returned 'kInvalidArguments'. Not running in AOT mode but could not resolve the kernel binary.
+[ERROR][flutter_elinux_engine.cc(249)] Failed to start Flutter engine: error 2
+```
+
 ### Tips: Debug on Linux desktop hosts
 Wayland compositors don't such as the title bar and close button, so Wayland apps need to create it themselves. In this software, Window decorations are shown by using `-d` option. Note that this feature is just for debugging on Linux hosts. Generally, in embedded systems, window decorations aren't necessary. Therefore, the window decorations are a very simple theme.
 
