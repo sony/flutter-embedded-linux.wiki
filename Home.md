@@ -4,6 +4,7 @@ Welcome to the flutter-embedded-linux wiki! All documentation for this software 
 
 ## 0. Design Document
 - [What's the difference between Linux desktop and Embedded Linux?](https://github.com/sony/flutter-embedded-linux/wiki/What's-the-difference-between-Linux-desktop-and-Embedded-Linux)
+- [Features of Embedded Linux embedding for Flutter](https://github.com/sony/flutter-embedded-linux/wiki/Features-of-Embedded-Linux-embedding-for-Flutter)
 
 ## 1. Building Flutter for Embedded Linux
 It is strongly recommended to try to build for x64 targets on x64 hosts at first to get an overall picture.
