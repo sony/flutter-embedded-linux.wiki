@@ -11,7 +11,6 @@ $ export PATH=$PATH:$(pwd)/depot_tools
 ```
 
 ### Python 2
-
 Python 2 is required to build. If you default installation is Python 3 you could workaround this by using virtualenv:
 
 ```Shell
@@ -49,6 +48,8 @@ You can check the current engine version (commit id / SHA):
 - [dev channel](https://raw.githubusercontent.com/flutter/flutter/dev/bin/internal/engine.version)
 - [beta channel](https://raw.githubusercontent.com/flutter/flutter/beta/bin/internal/engine.version)
 - [stable channel](https://raw.githubusercontent.com/flutter/flutter/stable/bin/internal/engine.version)
+
+See also: https://github.com/flutter/flutter/wiki/Flutter-build-release-channels
 
 You can also get the engine version from `${path_to_flutter_sdk_install}/flutter/bin/internal/engine.version` of the Flutter SDK which you are currently using.
 
