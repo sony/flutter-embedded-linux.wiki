@@ -1,17 +1,7 @@
 This page describes how to build Fluter apps.
 
 ## 1. Installing Flutter SDK
-See also: [Desktop support for Flutter](https://flutter.dev/desktop)
-
-```Shell
-$ git clone https://github.com/flutter/flutter
-$ sudo mv flutter /opt/
-$ export PATH=$PATH:/opt/flutter/bin
-$ flutter config --enable-linux-desktop
-$ flutter doctor
-```
-
-Please note that you must use **the same version (channel)** that you built Flutter embedder for. You can also get the engine version from `${path_to_flutter_sdk_install}/flutter/bin/internal/engine.version` of the Flutter SDK which you are currently using. I recommend that you use the latest version of the master channel for both the SDK and Flutter Engine. See also: [Building Flutter Engine](https://github.com/sony/flutter-embedded-linux/wiki/Building-Flutter-Engine-from-source)
+You need to install Flutter SDK. See: [Installing Flutter SDK](https://github.com/sony/flutter-embedded-linux/wiki/Installing-Flutter-SDK)
 
 ## 2. Building Flutter apps
 Here introduce how to build the flutter sample app.
