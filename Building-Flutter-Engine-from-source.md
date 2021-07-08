@@ -3,6 +3,9 @@ See also:
 - [Custom Flutter Engine Embedders](https://github.com/flutter/flutter/wiki/Custom-Flutter-Engine-Embedders)
 - [Custom Flutter Engine Embedding in AOT Mode](https://github.com/flutter/flutter/wiki/Custom-Flutter-Engine-Embedding-in-AOT-Mode)
 
+## 0. Use pre-build image
+You can also download a specific `libflutter_engine.so` version from https://github.com/sony/flutter-embedded-linux/releases/latest without having to build it. Currently, we are watiching Flutter beta version. However, please note that Flutter Engine is using many third-party software libraries. So you need to build the Flutter Engine yourself by following the steps below if you want to check all software licenses.
+
 ## 1. Install build tools
 
 ```
