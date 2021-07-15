@@ -1,5 +1,7 @@
 Welcome to the flutter-embedded-linux wiki! All documentation for this software is collected here.
 
+**We're preparing Flutter SDK for embedded Linux (eLinux) now, which is easy for embedded developers to develop Flutter apps for eLinux. Please wait soon.**
+
 # 💻 Contents
 
 ## 0. Design Document
