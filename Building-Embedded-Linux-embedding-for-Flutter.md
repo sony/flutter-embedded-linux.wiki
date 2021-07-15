@@ -70,11 +70,11 @@ $ cmake -DUSER_PROJECT_PATH=<path_to_user_project> -DCMAKE_BUILD_TYPE=Debug ..
 ## User configuration parameters (CMAKE options)
 Please edit `cmake/user_config.cmake` file.
 
-| Option | Description |
-| ------------- | ------------- |
-| BACKEND_TYPE | Select WAYLAND, DRM-GBM, DRM-EGLSTREAM, or X11 as the display backend type (The default setting is WAYLAND) |
-| DESKTOP_SHELL | Work as Weston desktop-shell |
-| USE_GLES3 | Use OpenGLES3 instead of OpenGLES2 |
+| Option | Description | Default |
+| ------------- | ------------- | ------------- |
+| BACKEND_TYPE | Select WAYLAND, DRM-GBM, DRM-EGLSTREAM, or X11 as the display backend type| WAYLAND |
+| DESKTOP_SHELL | Work as Weston desktop-shell | OFF |
+| USE_GLES3 | Use OpenGLES3 instead of OpenGLES2 | OFF |
 
 ### For release building options
 | Option | Description | Default |
