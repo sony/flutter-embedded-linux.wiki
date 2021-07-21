@@ -51,6 +51,19 @@ $ cmake -DUSER_PROJECT_PATH=examples/flutter-x11-client -DCMAKE_BUILD_TYPE=Relea
 $ cmake --build .
 ```
 
+### Build shared library for [flutter-elinux](https://github.com/sony/flutter-elinux)
+See also: https://github.com/sony/flutter-embedded-linux/wiki/Building-Embedded-Linux-embedding-for-Flutter/_edit#for-release-building-options
+
+#### Wayland / Debug mode
+```Shell
+$ cmake -DBUILD_ELINUX_SO=ON -DBACKEND_TYPE=WAYLAND -DCMAKE_BUILD_TYPE=Release -DENABLE_ELINUX_EMBEDDER_LOG=ON -DFLUTTER_RELEASE=OFF ..
+```
+
+#### Wayland / Release mode
+```Shell
+$ cmake -DBUILD_ELINUX_SO=ON -DBACKEND_TYPE=WAYLAND -DCMAKE_BUILD_TYPE=Release -DENABLE_ELINUX_EMBEDDER_LOG=OFF -DFLUTTER_RELEASE=ON ..
+```
+
 ## Cross-build
 You need to create a toolchain file to cross compile using the Yocto SDK for aarch64 on x64 hosts. [cross-toolchain-aarch64-template.cmake](https://github.com/sony/flutter-embedded-linux/blob/master/cmake/cross-toolchain-aarch64-template.cmake) is the templete file for aarch64 toolchain. Also, you need to modify <path_to_user_target_sysroot> appropriately for your environment if you want to use the template file.
 ```Shell
