@@ -52,7 +52,7 @@ $ cmake --build .
 ```
 
 ### Build shared library for [flutter-elinux](https://github.com/sony/flutter-elinux)
-See also: https://github.com/sony/flutter-embedded-linux/wiki/Building-Embedded-Linux-embedding-for-Flutter/_edit#for-release-building-options
+See also: (Release building options for flutter-elinux)[]
 
 #### Wayland / Debug mode
 ```Shell
@@ -89,7 +89,7 @@ Please edit `cmake/user_config.cmake` file.
 | DESKTOP_SHELL | Work as Weston desktop-shell | OFF |
 | USE_GLES3 | Use OpenGLES3 instead of OpenGLES2 | OFF |
 
-### For release building options
+### Release building options for flutter-elinux
 | Option | Description | Default |
 | ------------- | ------------- | ------------- |
 | BUILD_ELINUX_SO | Build .so file of elinux embedder | OFF |
