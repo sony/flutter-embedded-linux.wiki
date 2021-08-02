@@ -14,4 +14,4 @@
 - API compatibility with Flutter desktop for Windows and GLFW
   - APIs such as MethodChannel and EventChannel are completely the same with them
 
-![image](https://user-images.githubusercontent.com/62131389/124237712-c727af00-db52-11eb-954f-75865a3b602e.png)
+![image](https://user-images.githubusercontent.com/62131389/127822756-a3102713-5116-4c7a-9f51-6eac70801428.png)
