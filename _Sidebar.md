@@ -1,5 +1,7 @@
 # Documentation
 
+### &#x1f3e0; [Home](https://github.com/sony/flutter-embedded-linux/wiki)
+
 ## Setting up
 1. [Installing dependent libraries](https://github.com/sony/flutter-embedded-linux/wiki/Installing-dependent-libraries)
 2. [Installing Flutter SDK](https://github.com/sony/flutter-embedded-linux/wiki/Installing-Flutter-SDK)
