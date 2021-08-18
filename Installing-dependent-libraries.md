@@ -21,14 +21,6 @@ $ sudo apt install clang cmake build-essential pkg-config libegl1-mesa-dev libxk
 $ sudo apt install libwayland-dev wayland-protocols
 ```
 
-## Only when using weston desktop-shell
-- weston (>=8.0.0)
-- libweston-*-dev
-
-```Shell
-$ sudo apt install weston libweston-8-dev
-```
-
 ## Only when using DRM backend
 - libdrm
 - libgbm
