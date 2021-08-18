@@ -11,16 +11,6 @@ $ cmake -DUSER_PROJECT_PATH=examples/flutter-wayland-client -DCMAKE_BUILD_TYPE=R
 $ cmake --build .
 ```
 
-### Build for Wayland backend (Weston desktop-shell)
-This binary will run as a desktop-shell by setting `weston.ini` when Weston starts. See [Settings of weston.ini file](https://github.com/sony/flutter-embedded-linux/wiki/Settings-of-weston.ini-file-for-Weston-desktop-shell).
-
-```Shell
-$ mkdir build
-$ cd build
-$ cmake -DUSER_PROJECT_PATH=examples/flutter-weston-desktop-shell -DCMAKE_BUILD_TYPE=Release ..
-$ cmake --build .
-```
-
 ### Build for DRM backend
 
 #### Use GBM
@@ -88,7 +78,6 @@ Please edit `cmake/user_config.cmake` file.
 | Option | Description | Default |
 | ------------- | ------------- | ------------- |
 | BACKEND_TYPE | Select WAYLAND, DRM-GBM, DRM-EGLSTREAM, or X11 as the display backend type| WAYLAND |
-| DESKTOP_SHELL | Work as Weston desktop-shell | OFF |
 | USE_GLES3 | Use OpenGLES3 instead of OpenGLES2 | OFF |
 
 ### Release building options for flutter-elinux
