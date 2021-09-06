@@ -1,1 +1,1 @@
-To Be Added
+![artifacts](https://github.com/sony/flutter-elinux/blob/main/doc/images/artifact-relationships.png)
