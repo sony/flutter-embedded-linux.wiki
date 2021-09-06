@@ -98,6 +98,3 @@ $ cp .dart_tool/flutter_build/flutter-embedded-linux/libapp.so ${RESULT_DIR}/${B
 ```
 
 The build result: `build/linux-embedded-arm64/release/bundle`
-
-### FYI
-We are also contributing to add cross-building option support. See: https://github.com/flutter/flutter/issues/74929
