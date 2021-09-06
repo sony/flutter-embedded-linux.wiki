@@ -35,10 +35,10 @@ $ flutter-elinux build bundle --asset-dir=./bundle/data/flutter_assets
 $ cp <path_to_flutter_sdk_install>/bin/cache/artifacts/engine/elinux-common/icu/icudtl.dat ./bundle/data
 ```
 
-## 2-2. Cross-build (For Arm64 targets on x64 hosts)
+## 2-2. Cross-build for Arm64 targets on x64 hosts
 See: [Cross-building from x64 to arm64](https://github.com/sony/flutter-elinux/wiki/Building-flutter-apps#3-cross-building-from-x64-to-arm64)
 
-## 2-3. Cross-build (For Arm64 targets on x64 hosts) manually
+## 2-3. Cross-build for Arm64 targets on x64 hosts manually
 You need to `clang_x64/gen_snapshot` is one of the artifacts of the Flutter engine you built. See: [Building Flutter Engine](https://github.com/sony/flutter-embedded-linux/wiki/Building-Flutter-Engine-from-source)
 
 ### Build in release mode:
