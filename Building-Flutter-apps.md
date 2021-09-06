@@ -1,9 +1,9 @@
 This page describes how to build Fluter apps.
 
-## 1. Installing Flutter SDK
-You need to install Flutter SDK. See: [Installing Flutter SDK](https://github.com/sony/flutter-embedded-linux/wiki/Installing-Flutter-SDK)
+# 1. Installing flutter-elinux
+You need to install [flutter-elinux](https://github.com/sony/flutter-elinux). See: [flutter elinux install](https://github.com/sony/flutter-elinux/wiki/flutter-elinux-install)
 
-## 2. Building Flutter apps
+# 2. Building Flutter apps
 Here introduce how to build the flutter sample app.
 
 ## Self-build
@@ -13,38 +13,41 @@ Note that you need to build Flutter apps in the same mode(release/debug) `libflu
 
 ### Build in release mode:
 ```Shell
-$ flutter create sample
+$ flutter-elinux create sample
 $ cd sample
-$ flutter build linux
+$ flutter-elinux build elinux
 ```
-The build result: `build/linux/{cpu-arch}/release/bundle/`
+The build result: `build/elinux/{cpu-arch}/release/bundle/`
 
 ### Build in debug mode:
 ```Shell
-$ flutter create sample
+$ flutter-elinux create sample
 $ cd sample
-$ flutter build linux --debug
+$ flutter-elinux build elinux --debug
 ```
 
-The build result: `build/linux/{cpu-arch}/debug/bundle/`
+The build result: `build/elinux/{cpu-arch}/debug/bundle/`
 
 Also, You can do the following steps on both x64 and arm64 hosts. In debug mode, the Flutter bundle artifacts are not architecturally different between x64 and arm64.
 
 ```Shell
-$ flutter build bundle --asset-dir=./bundle/data/flutter_assets
-$ cp <path_to_flutter_sdk_install>/bin/cache/artifacts/engine/linux-*/icudtl.dat ./bundle/data
+$ flutter-elinux build bundle --asset-dir=./bundle/data/flutter_assets
+$ cp <path_to_flutter_sdk_install>/bin/cache/artifacts/engine/elinux-common/icu/icudtl.dat ./bundle/data
 ```
 
-## Cross-build (For Arm64 targets on x64 hosts)
+## Cross-build (For Arm64 targets on x64 hosts) using flutter-elinux
+See: [Cross-building from x64 to arm64](https://github.com/sony/flutter-elinux/wiki/Building-flutter-apps#3-cross-building-from-x64-to-arm64)
+
+## Manual Cross-build (For Arm64 targets on x64 hosts) 
 You need to `clang_x64/gen_snapshot` is one of the artifacts of the Flutter engine you built. See: [Building Flutter Engine](https://github.com/sony/flutter-embedded-linux/wiki/Building-Flutter-Engine-from-source)
 
 ### Build in release mode:
 ```Shell
-$ flutter create sample
+$ flutter-elinux create sample
 $ cd sample
 
 # Path to Flutter SDK
-$ export FLUTTER_SDK=/opt/flutter
+$ export FLUTTER_SDK=/opt/flutter-elinux/flutter
 
 # Package name of the build target Flutter app
 $ export APP_PACKAGE_NAME=sample
