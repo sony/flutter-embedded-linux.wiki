@@ -12,7 +12,7 @@ Welcome to the flutter-embedded-linux wiki!
 
 ## 1. Setting up
 1. [Installing dependent libraries](https://github.com/sony/flutter-embedded-linux/wiki/Installing-dependent-libraries)
-2. [Installing Flutter SDK](https://github.com/sony/flutter-embedded-linux/wiki/Installing-Flutter-SDK)
+2. [Installing flutter-elinux](https://github.com/sony/flutter-embedded-linux/wiki/Installing-flutter-elinux)
 
 ## 2. Building eLinux embedding for Flutter from source
 It is strongly recommended to try to build for x64 targets on x64 hosts at first to get an overall picture.
