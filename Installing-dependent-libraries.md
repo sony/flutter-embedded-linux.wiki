@@ -42,7 +42,10 @@ $ sudo apt install libx11-dev
 ## Install the Flutter Engine library
 This embedder requres `libflutter_engine.so` (Pre-build library of the Flutter Engine). You need to install it in `<path_to_cmake_build_directory>` to build. See: [Building Flutter Engine embedder](https://github.com/sony/flutter-embedded-linux/wiki/Building-Flutter-Engine-from-source)
 
-### Quick start (Not recommend)
+## Quick start (Use pre-built image)
+You can download a specific pre-built Flutter Engine (libflutter_engine.so) version from https://github.com/sony/flutter-embedded-linux/releases/latest without building it yourself.
+
+### Use the flutter official image (Not recommend)
 Or you can download a specific pre-built Flutter Engine from Google's infra by the following steps, but it's limited to **debug mode** and **x64** targets.
 
 #### Step 1)
