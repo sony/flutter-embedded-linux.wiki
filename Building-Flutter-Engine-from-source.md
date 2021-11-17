@@ -28,7 +28,7 @@ See also: https://github.com/dart-lang/sdk/wiki/Building#python-2
 ## 2. Create .gclient file
 
 ### When using the latest version of Flutter Engine
-It isn't recommended using the latest version unless you want to build the Engine. At the moment, we recommend the **beta** channel version.
+It isn't recommended using the latest version unless you want to build the Engine.
 
 ```yaml
 solutions = [
