@@ -51,7 +51,6 @@ solutions = [
 
 You can check the current engine version (commit-id / SHA):
 - [master channel](https://raw.githubusercontent.com/flutter/flutter/master/bin/internal/engine.version)
-- [dev channel](https://raw.githubusercontent.com/flutter/flutter/dev/bin/internal/engine.version)
 - [beta channel](https://raw.githubusercontent.com/flutter/flutter/beta/bin/internal/engine.version)
 - [stable channel](https://raw.githubusercontent.com/flutter/flutter/stable/bin/internal/engine.version)
 
