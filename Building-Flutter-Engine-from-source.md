@@ -91,42 +91,42 @@ $ cd src
 ### arm64 targets with debug mode
 
 ```Shell
-$ ./flutter/tools/gn --target-os linux --linux-cpu arm64 --runtime-mode debug --unoptimized --embedder-for-target --disable-desktop-embeddings
+$ ./flutter/tools/gn --target-os linux --linux-cpu arm64 --runtime-mode debug --unoptimized --embedder-for-target --disable-desktop-embeddings --no-build-embedder-examples
 $ ninja -C out/linux_debug_unopt_arm64
 ```
 
 ### arm64 targets with profile mode
 
 ```Shell
-$ ./flutter/tools/gn --target-os linux --linux-cpu arm64 --runtime-mode profile --no-lto --embedder-for-target --disable-desktop-embeddings
+$ ./flutter/tools/gn --target-os linux --linux-cpu arm64 --runtime-mode profile --no-lto --embedder-for-target --disable-desktop-embeddings --no-build-embedder-examples
 $ ninja -C out/linux_profile_arm64
 ```
 
 ### arm64 targets with release mode
 
 ```Shell
-$ ./flutter/tools/gn --target-os linux --linux-cpu arm64 --runtime-mode release --embedder-for-target --disable-desktop-embeddings
+$ ./flutter/tools/gn --target-os linux --linux-cpu arm64 --runtime-mode release --embedder-for-target --disable-desktop-embeddings --no-build-embedder-examples
 $ ninja -C out/linux_release_arm64
 ```
 
 ### x64 targets with debug mode
 
 ```Shell
-$ ./flutter/tools/gn --runtime-mode debug --unoptimized --embedder-for-target --disable-desktop-embeddings
+$ ./flutter/tools/gn --runtime-mode debug --unoptimized --embedder-for-target --disable-desktop-embeddings --no-build-embedder-examples
 $ ninja -C out/host_debug_unopt
 ```
 
 ### x64 targets with profile mode
 
 ```Shell
-$ ./flutter/tools/gn --runtime-mode profile --no-lto --embedder-for-target --disable-desktop-embeddings
+$ ./flutter/tools/gn --runtime-mode profile --no-lto --embedder-for-target --disable-desktop-embeddings --no-build-embedder-examples
 $ ninja -C out/host_profile
 ```
 
 ### x64 targets with release mode
 
 ```Shell
-$ ./flutter/tools/gn --runtime-mode release --embedder-for-target --disable-desktop-embeddings
+$ ./flutter/tools/gn --runtime-mode release --embedder-for-target --disable-desktop-embeddings --no-build-embedder-examples
 $ ninja -C out/host_release
 ```
 
