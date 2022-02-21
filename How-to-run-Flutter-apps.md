@@ -28,13 +28,13 @@ $ ./flutter-client -b ./sample/build/linux/x64/release/bundle -d
 ```Shell
 Usage: ./flutter-client --bundle=<value> 
 Global options:
--b, --bundle=<value>        Path to Flutter app bundle
--f, --fullscreen            Always full-screen display
--n, --no-cursor             No mouse cursor/pointer
--k, --onscreen-keyboard     Enable on-screen keyboard
--d, --window-decoration     Enable window decorations
--w, --width=<value>         Flutter app window width
--h, --height=<value>        Flutter app window height
+-b, --bundle=<value>      Path to Flutter project bundle
+-n, --no-cursor           No mouse cursor/pointer
+-r, --rotation=<value>    Window rotation(degree) [0(default)|90|180|270]
+-k, --onscreen-keyboard   Enable on-screen keyboard
+-d, --window-decoration   Enable window decorations
+-w, --width=<value>       Window width
+-h, --height=<value>      Window height
 ```
 
 ### Supplement
