@@ -80,6 +80,7 @@ Please edit `cmake/user_config.cmake` file.
 | BACKEND_TYPE | Select WAYLAND, DRM-GBM, DRM-EGLSTREAM, or X11 as the display backend type| WAYLAND |
 | USE_GLES3 | Use OpenGLES3 instead of OpenGLES2 | OFF |
 | ENABLE_EGL_ALPHA_COMPONENT_OF_COLOR_BUFFER | Use alpha component of the EGL color buffor | ON |
+| ENABLE_VSYNC | Enable embedder vsync | OFF |
 
 ### Release building options for flutter-elinux
 | Option | Description | Default |
