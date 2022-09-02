@@ -11,6 +11,7 @@ However, please note that Flutter Engine is using many third-party software libr
 ## 1. Install build tools
 
 ```
+$ sudo apt install g++-multilib git python3 curl
 $ git clone https://chromium.googlesource.com/chromium/tools/depot_tools.git
 $ export PATH=$PATH:$(pwd)/depot_tools
 ```
