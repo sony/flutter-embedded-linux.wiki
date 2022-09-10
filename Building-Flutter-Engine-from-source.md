@@ -93,7 +93,8 @@ $ cd src
 
 ```Shell
 $ ./flutter/tools/gn --target-os linux --linux-cpu arm64 --runtime-mode debug --unoptimized \
-                     --embedder-for-target --disable-desktop-embeddings --no-build-embedder-examples
+                     --embedder-for-target --disable-desktop-embeddings --no-build-embedder-examples \
+                     --enable-fontconfig
 $ ninja -C out/linux_debug_unopt_arm64
 ```
 
@@ -101,7 +102,8 @@ $ ninja -C out/linux_debug_unopt_arm64
 
 ```Shell
 $ ./flutter/tools/gn --target-os linux --linux-cpu arm64 --runtime-mode profile --no-lto \
-                     --embedder-for-target --disable-desktop-embeddings --no-build-embedder-examples
+                     --embedder-for-target --disable-desktop-embeddings --no-build-embedder-examples \
+                     --enable-fontconfig
 $ ninja -C out/linux_profile_arm64
 ```
 
@@ -109,7 +111,8 @@ $ ninja -C out/linux_profile_arm64
 
 ```Shell
 $ ./flutter/tools/gn --target-os linux --linux-cpu arm64 --runtime-mode release \
-                     --embedder-for-target --disable-desktop-embeddings --no-build-embedder-examples
+                     --embedder-for-target --disable-desktop-embeddings --no-build-embedder-examples \
+                     --enable-fontconfig
 $ ninja -C out/linux_release_arm64
 ```
 
@@ -117,7 +120,8 @@ $ ninja -C out/linux_release_arm64
 
 ```Shell
 $ ./flutter/tools/gn --runtime-mode debug --unoptimized \
-                     --embedder-for-target --disable-desktop-embeddings --no-build-embedder-examples
+                     --embedder-for-target --disable-desktop-embeddings --no-build-embedder-examples \
+                     --enable-fontconfig
 $ ninja -C out/host_debug_unopt
 ```
 
@@ -125,7 +129,8 @@ $ ninja -C out/host_debug_unopt
 
 ```Shell
 $ ./flutter/tools/gn --runtime-mode profile --no-lto \
-                     --embedder-for-target --disable-desktop-embeddings --no-build-embedder-examples
+                     --embedder-for-target --disable-desktop-embeddings --no-build-embedder-examples \
+                     --enable-fontconfig
 $ ninja -C out/host_profile
 ```
 
@@ -133,7 +138,8 @@ $ ninja -C out/host_profile
 
 ```Shell
 $ ./flutter/tools/gn --runtime-mode release \
-                     --embedder-for-target --disable-desktop-embeddings --no-build-embedder-examples
+                     --embedder-for-target --disable-desktop-embeddings --no-build-embedder-examples \
+                     --enable-fontconfig
 $ ninja -C out/host_release
 ```
 
