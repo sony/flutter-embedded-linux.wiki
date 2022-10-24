@@ -59,6 +59,10 @@ You need to switch from GUI which is running X11 or Wayland to the Character Use
 ```Shell
 $ Ctrl + Alt + F3 # Switching to CUI
 $ sudo FLUTTER_DRM_DEVICE="/dev/dri/card1" <binary_file_name> --bundle=./sample/build/linux/x64/release/bundle
+
+# You can also specify multi dri cards.
+# See also: https://github.com/sony/flutter-elinux/issues/143
+$ sudo FLUTTER_DRM_DEVICE="/dev/dri/card0:/dev/dri/card1" <binary_file_name> --bundle=./sample/build/linux/x64/release/bundle
 ```
 
 If you want to switch back from CUI to GUI, run `Ctrl + Alt + F2` keys in a terminal.
