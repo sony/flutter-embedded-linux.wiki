@@ -28,13 +28,18 @@ $ ./flutter-client -b ./sample/build/linux/x64/release/bundle -d
 ```Shell
 Usage: ./flutter-client --bundle=<value> 
 Global options:
--b, --bundle=<value>      Path to Flutter project bundle
--n, --no-cursor           No mouse cursor/pointer
--r, --rotation=<value>    Window rotation(degree) [0(default)|90|180|270]
--k, --onscreen-keyboard   Enable on-screen keyboard
--d, --window-decoration   Enable window decorations
--w, --width=<value>       Window width
--h, --height=<value>      Window height
+-b, --bundle=<value>              Path to Flutter project bundle
+-n, --no-cursor                   No mouse cursor/pointer
+-r, --rotation=<value>            Window rotation(degree) [0(default)|90|180|270]
+-s, --force-scale-factor=<value>  Force a scale factor instead using default value
+-v, --async-vblank                Don't sync to compositor redraw/vblank (eglSwapInterval 0)
+-t, --title=<value>               Window title
+-a, --app-id=<value>              XDG App ID
+-k, --onscreen-keyboard           Enable on-screen keyboard
+-d, --window-decoration           Enable window decorations
+-f, --fullscreen                  Always full-screen display
+-w, --width=<value>               Window width
+-h, --height=<value>              Window height
 ```
 
 ### Supplement
