@@ -15,8 +15,6 @@ It is strongly recommended to try to build for x64 targets on x64 hosts at first
 - [Source Code for examples](https://github.com/sony/flutter-embedded-linux/wiki/Source-Code-for-examples)
 - [Building Embedded Linux embedding for Flutter](https://github.com/sony/flutter-embedded-linux/wiki/Building-Embedded-Linux-embedding-for-Flutter)
 
-#### Building using Yocto
-
 If you want to build using Yocto, see: [meta-flutter](https://github.com/sony/meta-flutter)
 
 ### Running Flutter apps
