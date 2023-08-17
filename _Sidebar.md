@@ -6,7 +6,7 @@
 - [Installing dependent libraries](https://github.com/sony/flutter-embedded-linux/wiki/Installing-dependent-libraries)
 - [Installing flutter-elinux](https://github.com/sony/flutter-embedded-linux/wiki/Installing-flutter-elinux)
 
-### Building eLinux embedding for Flutter
+### Building eLinux embedding
 - [Building Flutter Engine from source](https://github.com/sony/flutter-embedded-linux/wiki/Building-Flutter-Engine-from-source)
 - [Source Code for examples](https://github.com/sony/flutter-embedded-linux/wiki/Source-Code-for-examples)
 - [Building Embedded Linux-embedding for Flutter](https://github.com/sony/flutter-embedded-linux/wiki/Building-Embedded-Linux-embedding-for-Flutter)
