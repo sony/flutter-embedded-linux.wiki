@@ -10,7 +10,7 @@ You need to install the following dependent libraries to build and run. Here int
 - OpenGL ES (>=2.0)
 
 ```Shell
-$ sudo apt install clang cmake build-essential pkg-config libegl1-mesa-dev libxkbcommon-dev libgles2-mesa-dev
+sudo apt install clang cmake build-essential pkg-config libegl1-mesa-dev libxkbcommon-dev libgles2-mesa-dev
 ```
 
 ## Only when using Wayland backend
@@ -18,7 +18,7 @@ $ sudo apt install clang cmake build-essential pkg-config libegl1-mesa-dev libxk
 - wayland-protocols (to generate the source files of Wayland protocols)
 
 ```Shell
-$ sudo apt install libwayland-dev wayland-protocols
+sudo apt install libwayland-dev wayland-protocols
 ```
 
 ## Only when using DRM backend
@@ -29,14 +29,14 @@ $ sudo apt install libwayland-dev wayland-protocols
 - libsystemd
 
 ```Shell
-$ sudo apt install libdrm-dev libgbm-dev libinput-dev libudev-dev libsystemd-dev
+sudo apt install libdrm-dev libgbm-dev libinput-dev libudev-dev libsystemd-dev
 ```
 
 ## Only when using x11 backend
 - x11
 
 ```Shell
-$ sudo apt install libx11-dev
+sudo apt install libx11-dev
 ```
 
 ## Install the Flutter Engine library
@@ -57,13 +57,15 @@ Check the version (SHA) of the channel you want to use. You can also get the ver
 
 #### Step 2)
 Download Flutter Engine embedder library. Note that replace `FLUTTER_ENGINE` with the SHA of the Flutter engine you want to use.
+
 ```Shell
-$ curl -O https://storage.googleapis.com/flutter_infra/flutter/FLUTTER_ENGINE/linux-x64/linux-x64-embedder
+curl -O https://storage.googleapis.com/flutter_infra/flutter/FLUTTER_ENGINE/linux-x64/linux-x64-embedder
 ```
 
 #### Step 3)
 Install the library. Note that the downloaded library is only **debug mode** and for **x64** targets. 
+
 ```Shell
-$ unzip ./linux-x64-embedder
-$ cp ./libflutter_engine.so <path_to_cmake_build_directory>
+unzip ./linux-x64-embedder
+cp ./libflutter_engine.so <path_to_cmake_build_directory>
 ```
