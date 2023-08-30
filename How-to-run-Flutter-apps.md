@@ -25,6 +25,8 @@ $ ./flutter-client -b ./sample/build/linux/x64/release/bundle -d
 
 `./flutter-client` has a few options. See the bellow.
 
+- Recommended to enable `--async-vblank` option to improve FPS if it works fine on your target platform.
+
 ```Shell
 Usage: ./build/flutter-client --bundle=<value> 
 Global options:
