@@ -1,6 +1,6 @@
 Welcome to the flutter-embedded-linux wiki!
 
-### This documentation is for eLinux embedding for Linux developers. If you develop your flutter app for eLinux, please use [flutter-elinux](https://github.com/sony/flutter-elinux).
+This documentation is for eLinux embedding for Linux developers. If you develop your flutter app for eLinux, please use [flutter-elinux](https://github.com/sony/flutter-elinux).
 
 ## 💻 Contents
 
