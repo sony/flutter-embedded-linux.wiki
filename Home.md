@@ -15,15 +15,12 @@ It is strongly recommended to try to build for x64 targets on x64 hosts at first
 - [Source Code for examples](https://github.com/sony/flutter-embedded-linux/wiki/Source-Code-for-examples)
 - [Building Embedded Linux embedding for Flutter](https://github.com/sony/flutter-embedded-linux/wiki/Building-Embedded-Linux-embedding-for-Flutter)
 
-If you want to build using Yocto, see: [meta-flutter](https://github.com/sony/meta-flutter)
+If you want to build using Yocto, see [meta-flutter](https://github.com/sony/meta-flutter)
 
 ### Running Flutter apps
 - [Building Flutter apps](https://github.com/sony/flutter-embedded-linux/wiki/Building-Flutter-apps)
 - [How to run Flutter apps](https://github.com/sony/flutter-embedded-linux/wiki/How-to-run-Flutter-apps)
 - [How to debug Flutter apps](https://github.com/sony/flutter-embedded-linux/wiki/How-to-debug-Flutter-apps)
-
-### Flutter plugins for eLinux
-See: https://github.com/sony/flutter-elinux-plugins
 
 ### Design Documents
 - [What's the difference between Linux desktop and Embedded Linux?](https://github.com/sony/flutter-embedded-linux/wiki/What's-the-difference-between-Linux-desktop-and-Embedded-Linux)
