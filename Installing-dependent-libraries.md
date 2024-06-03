@@ -26,10 +26,17 @@ sudo apt install libwayland-dev wayland-protocols
 - libgbm
 - libinput
 - libudev
+
+DRM backend requires either libsystemd or libuv. If both libsystemd and libuv exist, libsystemd will be used when building the embedder.
 - libsystemd
+- libuv
 
 ```Shell
 sudo apt install libdrm-dev libgbm-dev libinput-dev libudev-dev libsystemd-dev
+```
+Or
+```Shell
+sudo apt install libdrm-dev libgbm-dev libinput-dev libudev-dev libuv-dev
 ```
 
 ## Only when using x11 backend
