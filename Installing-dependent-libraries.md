@@ -27,7 +27,7 @@ sudo apt install libwayland-dev wayland-protocols
 - libinput
 - libudev
 
-DRM backend requires either libsystemd or libuv. If both libsystemd and libuv exist, libsystemd will be used when building the embedder.
+DRM backend requires either libsystemd or libuv. If both libsystemd and libuv exist, libsystemd will be used when building the embedder. See also https://github.com/sony/flutter-embedded-linux/pull/420
 - libsystemd
 - libuv
 
