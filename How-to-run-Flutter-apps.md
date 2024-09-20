@@ -75,6 +75,8 @@ $ sudo FLUTTER_DRM_DEVICE="/dev/dri/card0:/dev/dri/card1" <binary_file_name> --b
 
 If you want to switch back from CUI to GUI, run `Ctrl + Alt + F2` keys in a terminal.
 
+`FLUTTER_DRM_CONNECTOR` environment variable may be helpful for you. See https://github.com/sony/flutter-embedded-linux/issues/424 for the details.
+
 ### Note
 You need to run this program by a user who has the permission to access the input devices(/dev/input/xxx), if you use the DRM backend. Generally, it is a root user or a user who belongs to an input group.
 
